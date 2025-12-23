@@ -1,0 +1,710 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Codnodo - Desenvolvimento sob demanda e soluções digitais personalizadas. Sites, sistemas e consultoria tecnológica de alta qualidade.">
+    <meta name="keywords" content="desenvolvimento web, sites sob demanda, sistemas personalizados, consultoria digital, tecnologia">
+    <meta property="og:title" content="Codnodo - Desenvolvimento Sob Demanda">
+    <meta property="og:description" content="Soluções digitais personalizadas para seu negócio. Desenvolvimento rápido, ágil e sob medida.">
+    <meta property="og:type" content="website">
+    <title>Codnodo - Desenvolvimento Sob Demanda | Soluções Digitais</title>
+    <link rel="stylesheet" href="styles.css">
+    <script type="application/ld+json">
+    {
+        "@context": "https://schema.org",
+        "@type": "Organization",
+        "name": "Codnodo",
+        "description": "Desenvolvimento sob demanda e soluções digitais personalizadas",
+        "url": "https://codnodo.com.br"
+    }
+    </script>
+</head>
+<body>
+    <!-- Header com navegação e seletor de idioma -->
+    <header class="header">
+        <div class="container">
+            <div class="header-content">
+                <a href="#hero" class="logo">
+                    <span class="logo-text">cod<span class="logo-infinity">∞</span>do</span>
+                </a>
+                <button class="mobile-menu-toggle" id="mobileMenuToggle" aria-label="Menu" aria-expanded="false">
+                    <svg class="icon-menu" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                        <line x1="3" y1="6" x2="21" y2="6"></line>
+                        <line x1="3" y1="12" x2="21" y2="12"></line>
+                        <line x1="3" y1="18" x2="21" y2="18"></line>
+                    </svg>
+                    <svg class="icon-close hidden" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                        <line x1="18" y1="6" x2="6" y2="18"></line>
+                        <line x1="6" y1="6" x2="18" y2="18"></line>
+                    </svg>
+                </button>
+                <nav class="nav" id="mainNav">
+                    <ul class="nav-list">
+                        <li><a href="#projects" class="nav-link" data-section="projects">
+                            <span data-lang="pt">Projetos</span>
+                            <span data-lang="en" class="hidden">Projects</span>
+                        </a></li>
+                        <li><a href="#faq" class="nav-link" data-section="faq">
+                            <span data-lang="pt">FAQ</span>
+                            <span data-lang="en" class="hidden">FAQ</span>
+                        </a></li>
+                        <li><a href="#contact" class="nav-link" data-section="contact">
+                            <span data-lang="pt">Contato</span>
+                            <span data-lang="en" class="hidden">Contact</span>
+                        </a></li>
+                    </ul>
+                    <button class="lang-toggle" id="langToggle" aria-label="Trocar idioma">
+                        <span data-lang="pt">PT</span>
+                        <span data-lang="en" class="hidden">EN</span>
+                    </button>
+                </nav>
+            </div>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero" id="hero">
+        <div class="container">
+            <div class="hero-content">
+                <h1 class="hero-title">
+                    <span data-lang="pt">Você tem uma ideia. Precisa de um site ou sistema. Mas não quer esperar meses ou pagar uma fortuna.</span>
+                    <span data-lang="en" class="hidden">You have an idea. You need a website or system. But you don't want to wait months or pay a fortune.</span>
+                </h1>
+                <p class="hero-subtitle">
+                    <span data-lang="pt">A gente resolve isso. Sem enrolação, sem burocracia. Você fala o que precisa, a gente entrega funcionando.</span>
+                    <span data-lang="en" class="hidden">We solve that. No BS, no bureaucracy. You tell us what you need, we deliver it working.</span>
+                </p>
+                <div class="hero-cta">
+                    <a href="https://wa.me/5511999999999?text=Olá%20Codnodo!%20Gostaria%20de%20saber%20mais%20sobre%20seus%20serviços." 
+                       class="btn btn-primary" 
+                       target="_blank" 
+                       rel="noopener noreferrer"
+                       data-whatsapp-pt="https://wa.me/5511999999999?text=Olá%20Codnodo!%20Gostaria%20de%20saber%20mais%20sobre%20seus%20serviços."
+                       data-whatsapp-en="https://wa.me/5511999999999?text=Hello%20Codnodo!%20I%20would%20like%20to%20know%20more%20about%20your%20services.">
+                        <span data-lang="pt">Fale com a Codnodo no WhatsApp</span>
+                        <span data-lang="en" class="hidden">Talk to Codnodo on WhatsApp</span>
+                    </a>
+                    <a href="#projects" class="btn btn-secondary">
+                        <span data-lang="pt">Ver projetos reais</span>
+                        <span data-lang="en" class="hidden">See real projects</span>
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Seção de Dores -->
+    <section class="pains" id="pains">
+        <div class="container">
+            <div class="pains-content">
+                <h2 class="pains-title">
+                    <span data-lang="pt">Já passou por isso?</span>
+                    <span data-lang="en" class="hidden">Been there?</span>
+                </h2>
+                <div class="pains-grid">
+                    <div class="pain-item">
+                        <div class="pain-icon">
+                            <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                                <circle cx="12" cy="12" r="10"></circle>
+                                <line x1="12" y1="8" x2="12" y2="12"></line>
+                                <line x1="12" y1="16" x2="12.01" y2="16"></line>
+                            </svg>
+                        </div>
+                        <p class="pain-text">
+                            <span data-lang="pt">Contratou um desenvolvedor, pagou adiantado, e ele sumiu. Agora você está sem dinheiro e sem projeto.</span>
+                            <span data-lang="en" class="hidden">Hired a developer, paid upfront, and they disappeared. Now you're out of money and without a project.</span>
+                        </p>
+                    </div>
+                    <div class="pain-item">
+                        <div class="pain-icon">
+                            <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                                <circle cx="12" cy="12" r="10"></circle>
+                                <polyline points="12 6 12 12 16 14"></polyline>
+                            </svg>
+                        </div>
+                        <p class="pain-text">
+                            <span data-lang="pt">O projeto que era pra 2 meses virou 6 meses. E ainda não está pronto.</span>
+                            <span data-lang="en" class="hidden">The project that was supposed to take 2 months became 6 months. And it's still not ready.</span>
+                        </p>
+                    </div>
+                    <div class="pain-item">
+                        <div class="pain-icon">
+                            <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                                <line x1="12" y1="1" x2="12" y2="23"></line>
+                                <path d="M17 5H9.5a3.5 3.5 0 0 0 0 7h5a3.5 3.5 0 0 1 0 7H6"></path>
+                            </svg>
+                        </div>
+                        <p class="pain-text">
+                            <span data-lang="pt">O orçamento estourou e você não sabe onde. Cada mudança custa mais uma fortuna.</span>
+                            <span data-lang="en" class="hidden">The budget exploded and you don't know where. Every change costs another fortune.</span>
+                        </p>
+                    </div>
+                </div>
+                <p class="pains-closing">
+                    <span data-lang="pt">A gente entende. Por isso trabalhamos diferente.</span>
+                    <span data-lang="en" class="hidden">We get it. That's why we work differently.</span>
+                </p>
+            </div>
+        </div>
+    </section>
+
+    <!-- O Que Fazemos -->
+    <section class="services" id="services">
+        <div class="container">
+            <h2 class="section-title">
+                <span data-lang="pt">O que a gente faz na prática</span>
+                <span data-lang="en" class="hidden">What we actually do</span>
+            </h2>
+            <div class="services-grid">
+                <div class="service-card">
+                    <div class="service-icon">
+                        <svg width="48" height="48" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                            <rect x="2" y="3" width="20" height="14" rx="2" ry="2"></rect>
+                            <line x1="8" y1="21" x2="16" y2="21"></line>
+                            <line x1="12" y1="17" x2="12" y2="21"></line>
+                        </svg>
+                    </div>
+                    <h3 class="service-title">
+                        <span data-lang="pt">Sites Sob Demanda</span>
+                        <span data-lang="en" class="hidden">On-Demand Websites</span>
+                    </h3>
+                    <p class="service-description">
+                        <span data-lang="pt">Seu negócio precisa aparecer online. A gente faz o site que converte visitante em cliente. Sem complicação.</span>
+                        <span data-lang="en" class="hidden">Your business needs to appear online. We make the website that converts visitors into customers. No complications.</span>
+                    </p>
+                </div>
+                <div class="service-card">
+                    <div class="service-icon">
+                        <svg width="48" height="48" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                            <circle cx="12" cy="12" r="3"></circle>
+                            <path d="M12 1v6m0 6v6m9-9h-6m-6 0H3m15.364 6.364l-4.243-4.243m-4.242 4.242L5.636 18.364M18.364 5.636l-4.243 4.243M9.879 9.879L5.636 5.636"></path>
+                        </svg>
+                    </div>
+                    <h3 class="service-title">
+                        <span data-lang="pt">Sistemas Personalizados</span>
+                        <span data-lang="en" class="hidden">Custom Systems</span>
+                    </h3>
+                    <p class="service-description">
+                        <span data-lang="pt">Você está fazendo tudo na mão? A gente cria o sistema que automatiza e deixa seu time focar no que importa.</span>
+                        <span data-lang="en" class="hidden">Doing everything manually? We create the system that automates and lets your team focus on what matters.</span>
+                    </p>
+                </div>
+                <div class="service-card">
+                    <div class="service-icon">
+                        <svg width="48" height="48" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                            <path d="M21 16V8a2 2 0 0 0-1-1.73l-7-4a2 2 0 0 0-2 0l-7 4A2 2 0 0 0 3 8v8a2 2 0 0 0 1 1.73l7 4a2 2 0 0 0 2 0l7-4A2 2 0 0 0 21 16z"></path>
+                            <polyline points="3.27 6.96 12 12.01 20.73 6.96"></polyline>
+                            <line x1="12" y1="22.08" x2="12" y2="12"></line>
+                        </svg>
+                    </div>
+                    <h3 class="service-title">
+                        <span data-lang="pt">Consultoria Digital</span>
+                        <span data-lang="en" class="hidden">Digital Consulting</span>
+                    </h3>
+                    <p class="service-description">
+                        <span data-lang="pt">Não sabe por onde começar? A gente senta com você, entende seu negócio e mostra o caminho certo.</span>
+                        <span data-lang="en" class="hidden">Don't know where to start? We sit with you, understand your business and show you the right path.</span>
+                    </p>
+                </div>
+                <div class="service-card">
+                    <div class="service-icon">
+                        <svg width="48" height="48" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                            <path d="M13 2L3 14h9l-1 8 10-12h-9l1-8z"></path>
+                        </svg>
+                    </div>
+                    <h3 class="service-title">
+                        <span data-lang="pt">Soluções Sob Medida</span>
+                        <span data-lang="en" class="hidden">Tailored Solutions</span>
+                    </h3>
+                    <p class="service-description">
+                        <span data-lang="pt">Não vendemos pacote pronto. Seu negócio é único, seu projeto também precisa ser.</span>
+                        <span data-lang="en" class="hidden">We don't sell ready-made packages. Your business is unique, your project needs to be too.</span>
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Por Que a Codnodo -->
+    <section class="why" id="why">
+        <div class="container">
+            <h2 class="section-title">
+                <span data-lang="pt">Por Que a Codnodo</span>
+                <span data-lang="en" class="hidden">Why Codnodo</span>
+            </h2>
+            <div class="why-content">
+                <div class="why-grid">
+                    <div class="why-item">
+                        <div class="why-check">
+                            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round">
+                                <polyline points="20 6 9 17 4 12"></polyline>
+                            </svg>
+                        </div>
+                        <div class="why-text">
+                            <h3 class="why-title">
+                                <span data-lang="pt">Desenvolvimento Sob Demanda</span>
+                                <span data-lang="en" class="hidden">On-Demand Development</span>
+                            </h3>
+                            <p class="why-description">
+                                <span data-lang="pt">Você precisa, nós desenvolvemos. Sem burocracias desnecessárias, com foco total em entregar o que seu negócio precisa, quando precisa.</span>
+                                <span data-lang="en" class="hidden">You need it, we develop it. Without unnecessary bureaucracy, with total focus on delivering what your business needs, when it needs it.</span>
+                            </p>
+                        </div>
+                    </div>
+                    <div class="why-item">
+                        <div class="why-check">
+                            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round">
+                                <polyline points="20 6 9 17 4 12"></polyline>
+                            </svg>
+                        </div>
+                        <div class="why-text">
+                            <h3 class="why-title">
+                                <span data-lang="pt">Soluções Sob Medida</span>
+                                <span data-lang="en" class="hidden">Custom Solutions</span>
+                            </h3>
+                            <p class="why-description">
+                                <span data-lang="pt">Cada projeto é único. Analisamos suas necessidades específicas e criamos soluções que realmente resolvem seus problemas.</span>
+                                <span data-lang="en" class="hidden">Each project is unique. We analyze your specific needs and create solutions that actually solve your problems.</span>
+                            </p>
+                        </div>
+                    </div>
+                    <div class="why-item">
+                        <div class="why-check">
+                            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round">
+                                <polyline points="20 6 9 17 4 12"></polyline>
+                            </svg>
+                        </div>
+                        <div class="why-text">
+                            <h3 class="why-title">
+                                <span data-lang="pt">Agilidade e Qualidade</span>
+                                <span data-lang="en" class="hidden">Agility and Quality</span>
+                            </h3>
+                            <p class="why-description">
+                                <span data-lang="pt">Rápido não significa mal feito. Entregamos projetos de alta qualidade em prazos que respeitam sua urgência.</span>
+                                <span data-lang="en" class="hidden">Fast doesn't mean poorly done. We deliver high-quality projects within deadlines that respect your urgency.</span>
+                            </p>
+                        </div>
+                    </div>
+                    <div class="why-item">
+                        <div class="why-check">
+                            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round">
+                                <polyline points="20 6 9 17 4 12"></polyline>
+                            </svg>
+                        </div>
+                        <div class="why-text">
+                            <h3 class="why-title">
+                                <span data-lang="pt">Visão Estratégica</span>
+                                <span data-lang="en" class="hidden">Strategic Vision</span>
+                            </h3>
+                            <p class="why-description">
+                                <span data-lang="pt">Não apenas codificamos. Pensamos estrategicamente sobre como a tecnologia pode impulsionar seus resultados de negócio.</span>
+                                <span data-lang="en" class="hidden">We don't just code. We think strategically about how technology can drive your business results.</span>
+                            </p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Projetos Realizados -->
+    <section class="projects" id="projects">
+        <div class="container">
+            <h2 class="section-title">
+                <span data-lang="pt">Projetos reais, resultados reais</span>
+                <span data-lang="en" class="hidden">Real projects, real results</span>
+            </h2>
+            <p class="section-subtitle">
+                <span data-lang="pt">Não são cases genéricos. São histórias de clientes que confiaram na gente e viram resultado.</span>
+                <span data-lang="en" class="hidden">Not generic cases. Real stories from clients who trusted us and saw results.</span>
+            </p>
+            <div class="projects-grid">
+                <div class="project-card">
+                    <div class="project-image">
+                        <div class="project-image-placeholder">
+                            <svg width="80" height="80" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+                                <rect x="3" y="3" width="18" height="18" rx="2" ry="2"></rect>
+                                <line x1="9" y1="3" x2="9" y2="21"></line>
+                                <line x1="3" y1="9" x2="21" y2="9"></line>
+                            </svg>
+                        </div>
+                    </div>
+                    <div class="project-content">
+                        <div class="project-category">E-commerce</div>
+                        <h3 class="project-title">
+                            <span data-lang="pt">Loja online que multiplicou vendas</span>
+                            <span data-lang="en" class="hidden">Online store that multiplied sales</span>
+                        </h3>
+                        <div class="project-story">
+                            <p class="project-context">
+                                <span data-lang="pt"><strong>O problema:</strong> Cliente vendia só pelo Instagram. Queria uma loja online mas tinha medo de gastar muito e não dar certo.</span>
+                                <span data-lang="en" class="hidden"><strong>The problem:</strong> Client only sold on Instagram. Wanted an online store but was afraid of spending too much and it not working.</span>
+                            </p>
+                            <p class="project-solution">
+                                <span data-lang="pt"><strong>O que fizemos:</strong> Criamos a loja completa em 45 dias. Integração com pagamento, gestão de produtos, tudo funcionando.</span>
+                                <span data-lang="en" class="hidden"><strong>What we did:</strong> Created the complete store in 45 days. Payment integration, product management, everything working.</span>
+                            </p>
+                            <div class="project-result">
+                                <span class="result-label">
+                                    <span data-lang="pt">Resultado:</span>
+                                    <span data-lang="en" class="hidden">Result:</span>
+                                </span>
+                                <span class="result-value">+180% vendas</span>
+                                <span class="result-period">
+                                    <span data-lang="pt">no primeiro trimestre</span>
+                                    <span data-lang="en" class="hidden">in first quarter</span>
+                                </span>
+                            </div>
+                        </div>
+                        <div class="project-testimonial">
+                            <p class="testimonial-text">
+                                <span data-lang="pt">"Achei que ia ser complicado. Mas foi tranquilo, entregaram no prazo e agora vendo muito mais."</span>
+                                <span data-lang="en" class="hidden">"I thought it would be complicated. But it was smooth, they delivered on time and now I sell much more."</span>
+                            </p>
+                            <p class="testimonial-author">— Cliente E-commerce</p>
+                        </div>
+                        <div class="project-tech">
+                            <span class="tech-tag">React</span>
+                            <span class="tech-tag">Node.js</span>
+                            <span class="tech-tag">MongoDB</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="project-card">
+                    <div class="project-image">
+                        <div class="project-image-placeholder">
+                            <svg width="80" height="80" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+                                <rect x="2" y="3" width="20" height="14" rx="2" ry="2"></rect>
+                                <line x1="8" y1="21" x2="16" y2="21"></line>
+                                <line x1="12" y1="17" x2="12" y2="21"></line>
+                            </svg>
+                        </div>
+                    </div>
+                    <div class="project-content">
+                        <div class="project-category">Sistema Corporativo</div>
+                        <h3 class="project-title">
+                            <span data-lang="pt">Automação que salvou tempo e dinheiro</span>
+                            <span data-lang="en" class="hidden">Automation that saved time and money</span>
+                        </h3>
+                        <div class="project-story">
+                            <p class="project-context">
+                                <span data-lang="pt"><strong>O problema:</strong> Time gastava horas fazendo relatórios manualmente. Erros constantes, retrabalho todo dia.</span>
+                                <span data-lang="en" class="hidden"><strong>The problem:</strong> Team spent hours making reports manually. Constant errors, rework every day.</span>
+                            </p>
+                            <p class="project-solution">
+                                <span data-lang="pt"><strong>O que fizemos:</strong> Sistema que automatiza tudo. Relatórios saem sozinhos, sem erro humano.</span>
+                                <span data-lang="en" class="hidden"><strong>What we did:</strong> System that automates everything. Reports come out automatically, no human error.</span>
+                            </p>
+                            <div class="project-result">
+                                <span class="result-label">
+                                    <span data-lang="pt">Resultado:</span>
+                                    <span data-lang="en" class="hidden">Result:</span>
+                                </span>
+                                <span class="result-value">-60% tempo</span>
+                                <span class="result-period">
+                                    <span data-lang="pt">de operação</span>
+                                    <span data-lang="en" class="hidden">operation time</span>
+                                </span>
+                            </div>
+                        </div>
+                        <div class="project-testimonial">
+                            <p class="testimonial-text">
+                                <span data-lang="pt">"Meu time voltou a focar no que importa. Os erros sumiram e a produtividade explodiu."</span>
+                                <span data-lang="en" class="hidden">"My team went back to focusing on what matters. Errors disappeared and productivity exploded."</span>
+                            </p>
+                            <p class="testimonial-author">— CEO, Empresa de Logística</p>
+                        </div>
+                        <div class="project-tech">
+                            <span class="tech-tag">Vue.js</span>
+                            <span class="tech-tag">Python</span>
+                            <span class="tech-tag">PostgreSQL</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="project-card">
+                    <div class="project-image">
+                        <div class="project-image-placeholder">
+                            <svg width="80" height="80" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+                                <path d="M21 16V8a2 2 0 0 0-1-1.73l-7-4a2 2 0 0 0-2 0l-7 4A2 2 0 0 0 3 8v8a2 2 0 0 0 1 1.73l7 4a2 2 0 0 0 2 0l7-4A2 2 0 0 0 21 16z"></path>
+                                <polyline points="3.27 6.96 12 12.01 20.73 6.96"></polyline>
+                                <line x1="12" y1="22.08" x2="12" y2="12"></line>
+                            </svg>
+                        </div>
+                    </div>
+                    <div class="project-content">
+                        <div class="project-category">Landing Page</div>
+                        <h3 class="project-title">
+                            <span data-lang="pt">Página que converte de verdade</span>
+                            <span data-lang="en" class="hidden">Page that actually converts</span>
+                        </h3>
+                        <div class="project-story">
+                            <p class="project-context">
+                                <span data-lang="pt"><strong>O problema:</strong> Site bonito mas ninguém preenchia o formulário. Investia em tráfego mas não gerava lead.</span>
+                                <span data-lang="en" class="hidden"><strong>The problem:</strong> Beautiful site but no one filled the form. Invested in traffic but didn't generate leads.</span>
+                            </p>
+                            <p class="project-solution">
+                                <span data-lang="pt"><strong>O que fizemos:</strong> Redesenhamos focando em conversão. Copy direto, CTA claro, tudo otimizado.</span>
+                                <span data-lang="en" class="hidden"><strong>What we did:</strong> Redesigned focusing on conversion. Direct copy, clear CTA, everything optimized.</span>
+                            </p>
+                            <div class="project-result">
+                                <span class="result-label">
+                                    <span data-lang="pt">Resultado:</span>
+                                    <span data-lang="en" class="hidden">Result:</span>
+                                </span>
+                                <span class="result-value">+250% conversão</span>
+                                <span class="result-period">
+                                    <span data-lang="pt">em leads</span>
+                                    <span data-lang="en" class="hidden">in leads</span>
+                                </span>
+                            </div>
+                        </div>
+                        <div class="project-testimonial">
+                            <p class="testimonial-text">
+                                <span data-lang="pt">"Agora cada real investido em tráfego vira lead de verdade. Mudou completamente meu negócio."</span>
+                                <span data-lang="en" class="hidden">"Now every real invested in traffic becomes a real lead. Completely changed my business."</span>
+                            </p>
+                            <p class="testimonial-author">— Founder, Startup de SaaS</p>
+                        </div>
+                        <div class="project-tech">
+                            <span class="tech-tag">HTML5</span>
+                            <span class="tech-tag">CSS3</span>
+                            <span class="tech-tag">JavaScript</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Prova Social / Portfólio -->
+    <section class="portfolio" id="portfolio">
+        <div class="container">
+            <h2 class="section-title">
+                <span data-lang="pt">Projetos que Entregam Resultados</span>
+                <span data-lang="en" class="hidden">Projects That Deliver Results</span>
+            </h2>
+            <p class="section-subtitle">
+                <span data-lang="pt">Trabalhamos com empresas de diversos segmentos, sempre focados em resultados mensuráveis e satisfação do cliente.</span>
+                <span data-lang="en" class="hidden">We work with companies from various segments, always focused on measurable results and customer satisfaction.</span>
+            </p>
+            <div class="portfolio-grid">
+                <div class="portfolio-card">
+                    <div class="portfolio-category">
+                        <span data-lang="pt">E-commerce</span>
+                        <span data-lang="en" class="hidden">E-commerce</span>
+                    </div>
+                    <h3 class="portfolio-title">
+                        <span data-lang="pt">Plataforma de Vendas Online</span>
+                        <span data-lang="en" class="hidden">Online Sales Platform</span>
+                    </h3>
+                    <p class="portfolio-description">
+                        <span data-lang="pt">Sistema completo de e-commerce desenvolvido em 45 dias. Resultado: aumento de 180% nas vendas online no primeiro trimestre.</span>
+                        <span data-lang="en" class="hidden">Complete e-commerce system developed in 45 days. Result: 180% increase in online sales in the first quarter.</span>
+                    </p>
+                </div>
+                <div class="portfolio-card">
+                    <div class="portfolio-category">
+                        <span data-lang="pt">Sistema Corporativo</span>
+                        <span data-lang="en" class="hidden">Corporate System</span>
+                    </div>
+                    <h3 class="portfolio-title">
+                        <span data-lang="pt">Gestão de Processos Internos</span>
+                        <span data-lang="en" class="hidden">Internal Process Management</span>
+                    </h3>
+                    <p class="portfolio-description">
+                        <span data-lang="pt">Automação de processos que reduziu tempo de operação em 60% e eliminou erros manuais. Desenvolvido sob medida para o cliente.</span>
+                        <span data-lang="en" class="hidden">Process automation that reduced operation time by 60% and eliminated manual errors. Custom developed for the client.</span>
+                    </p>
+                </div>
+                <div class="portfolio-card">
+                    <div class="portfolio-category">
+                        <span data-lang="pt">Landing Page</span>
+                        <span data-lang="en" class="hidden">Landing Page</span>
+                    </div>
+                    <h3 class="portfolio-title">
+                        <span data-lang="pt">Página de Conversão</span>
+                        <span data-lang="en" class="hidden">Conversion Page</span>
+                    </h3>
+                    <p class="portfolio-description">
+                        <span data-lang="pt">Landing page otimizada que aumentou taxa de conversão em 250%. Design moderno, performance excepcional e resultados comprovados.</span>
+                        <span data-lang="en" class="hidden">Optimized landing page that increased conversion rate by 250%. Modern design, exceptional performance and proven results.</span>
+                    </p>
+                </div>
+            </div>
+            <div class="portfolio-stats">
+                <div class="stat-item">
+                    <div class="stat-number">50+</div>
+                    <div class="stat-label">
+                        <span data-lang="pt">Projetos Entregues</span>
+                        <span data-lang="en" class="hidden">Projects Delivered</span>
+                    </div>
+                </div>
+                <div class="stat-item">
+                    <div class="stat-number">98%</div>
+                    <div class="stat-label">
+                        <span data-lang="pt">Satisfação do Cliente</span>
+                        <span data-lang="en" class="hidden">Client Satisfaction</span>
+                    </div>
+                </div>
+                <div class="stat-item">
+                    <div class="stat-number">100%</div>
+                    <div class="stat-label">
+                        <span data-lang="pt">Entrega no Prazo</span>
+                        <span data-lang="en" class="hidden">On-Time Delivery</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Formulário / CTA Final -->
+    <section class="cta-final" id="contact">
+        <div class="container">
+            <div class="cta-content">
+                <h2 class="cta-title">
+                    <span data-lang="pt">Bora conversar sobre seu projeto?</span>
+                    <span data-lang="en" class="hidden">Let's talk about your project?</span>
+                </h2>
+                <p class="cta-subtitle">
+                    <span data-lang="pt">Sem compromisso, sem enrolação. Só uma conversa honesta pra entender o que você precisa e como a gente pode ajudar.</span>
+                    <span data-lang="en" class="hidden">No commitment, no BS. Just an honest conversation to understand what you need and how we can help.</span>
+                </p>
+                <div class="cta-benefits">
+                    <div class="cta-benefit">
+                        <span class="cta-benefit-icon">
+                            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                                <path d="M13 2L3 14h9l-1 8 10-12h-9l1-8z"></path>
+                            </svg>
+                        </span>
+                        <span data-lang="pt">Resposta rápida</span>
+                        <span data-lang="en" class="hidden">Quick response</span>
+                    </div>
+                    <div class="cta-benefit">
+                        <span class="cta-benefit-icon">
+                            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                                <path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"></path>
+                            </svg>
+                        </span>
+                        <span data-lang="pt">Sem compromisso</span>
+                        <span data-lang="en" class="hidden">No commitment</span>
+                    </div>
+                    <div class="cta-benefit">
+                        <span class="cta-benefit-icon">
+                            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                                <circle cx="12" cy="12" r="10"></circle>
+                                <polyline points="12 6 12 12 16 14"></polyline>
+                            </svg>
+                        </span>
+                        <span data-lang="pt">Vamos entender seu projeto</span>
+                        <span data-lang="en" class="hidden">Let's understand your project</span>
+                    </div>
+                </div>
+                <a href="https://wa.me/5511999999999?text=Olá%20Codnodo!%20Gostaria%20de%20conversar%20sobre%20meu%20projeto." 
+                   class="btn btn-primary btn-large"
+                   target="_blank"
+                   rel="noopener noreferrer"
+                   data-whatsapp-pt="https://wa.me/5511999999999?text=Olá%20Codnodo!%20Gostaria%20de%20conversar%20sobre%20meu%20projeto."
+                   data-whatsapp-en="https://wa.me/5511999999999?text=Hello%20Codnodo!%20I%20would%20like%20to%20talk%20about%20my%20project.">
+                    <span data-lang="pt">Fale Conosco no WhatsApp</span>
+                    <span data-lang="en" class="hidden">Contact Us on WhatsApp</span>
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- FAQ -->
+    <section class="faq" id="faq">
+        <div class="container">
+            <h2 class="section-title">
+                <span data-lang="pt">Perguntas Frequentes</span>
+                <span data-lang="en" class="hidden">Frequently Asked Questions</span>
+            </h2>
+            <div class="faq-list">
+                <div class="faq-item">
+                    <button class="faq-question" aria-expanded="false">
+                        <span data-lang="pt">Quanto custa um projeto?</span>
+                        <span data-lang="en" class="hidden">How much does a project cost?</span>
+                        <span class="faq-icon">+</span>
+                    </button>
+                    <div class="faq-answer">
+                        <p data-lang="pt">Cada projeto é único e o investimento varia conforme escopo, complexidade e prazo. Oferecemos orçamentos transparentes e personalizados após entender suas necessidades específicas. Entre em contato para uma avaliação sem compromisso.</p>
+                        <p data-lang="en" class="hidden">Each project is unique and the investment varies according to scope, complexity and deadline. We offer transparent and personalized quotes after understanding your specific needs. Contact us for a no-obligation assessment.</p>
+                    </div>
+                </div>
+                <div class="faq-item">
+                    <button class="faq-question" aria-expanded="false">
+                        <span data-lang="pt">Vocês atendem pequenas empresas?</span>
+                        <span data-lang="en" class="hidden">Do you serve small businesses?</span>
+                        <span class="faq-icon">+</span>
+                    </button>
+                    <div class="faq-answer">
+                        <p data-lang="pt">Sim! Trabalhamos com empresas de todos os portes, desde startups até grandes corporações. Acreditamos que toda empresa, independente do tamanho, merece soluções tecnológicas de qualidade.</p>
+                        <p data-lang="en" class="hidden">Yes! We work with companies of all sizes, from startups to large corporations. We believe that every company, regardless of size, deserves quality technological solutions.</p>
+                    </div>
+                </div>
+                <div class="faq-item">
+                    <button class="faq-question" aria-expanded="false">
+                        <span data-lang="pt">Quanto tempo leva para desenvolver um projeto?</span>
+                        <span data-lang="en" class="hidden">How long does it take to develop a project?</span>
+                        <span class="faq-icon">+</span>
+                    </button>
+                    <div class="faq-answer">
+                        <p data-lang="pt">O prazo depende da complexidade do projeto. Uma landing page pode ficar pronta em 1-2 semanas, enquanto sistemas mais complexos podem levar de 1 a 3 meses. Sempre definimos prazos realistas e mantemos você informado durante todo o processo.</p>
+                        <p data-lang="en" class="hidden">The deadline depends on the project's complexity. A landing page can be ready in 1-2 weeks, while more complex systems can take 1 to 3 months. We always set realistic deadlines and keep you informed throughout the process.</p>
+                    </div>
+                </div>
+                <div class="faq-item">
+                    <button class="faq-question" aria-expanded="false">
+                        <span data-lang="pt">Como funciona o processo de desenvolvimento?</span>
+                        <span data-lang="en" class="hidden">How does the development process work?</span>
+                        <span class="faq-icon">+</span>
+                    </button>
+                    <div class="faq-answer">
+                        <p data-lang="pt">Nosso processo é simples e transparente: 1) Conversa inicial para entender suas necessidades, 2) Proposta detalhada com escopo e investimento, 3) Desenvolvimento com acompanhamento constante, 4) Entrega e suporte pós-lançamento. Você sempre sabe o que está acontecendo.</p>
+                        <p data-lang="en" class="hidden">Our process is simple and transparent: 1) Initial conversation to understand your needs, 2) Detailed proposal with scope and investment, 3) Development with constant monitoring, 4) Delivery and post-launch support. You always know what's happening.</p>
+                    </div>
+                </div>
+                <div class="faq-item">
+                    <button class="faq-question" aria-expanded="false">
+                        <span data-lang="pt">O atendimento é personalizado?</span>
+                        <span data-lang="en" class="hidden">Is the service personalized?</span>
+                        <span class="faq-icon">+</span>
+                    </button>
+                    <div class="faq-answer">
+                        <p data-lang="pt">Absolutamente! Não trabalhamos com pacotes prontos ou soluções genéricas. Cada projeto recebe atenção personalizada, com análise detalhada das suas necessidades específicas. Você terá um ponto de contato direto e comunicação constante durante todo o desenvolvimento.</p>
+                        <p data-lang="en" class="hidden">Absolutely! We don't work with ready-made packages or generic solutions. Each project receives personalized attention, with detailed analysis of your specific needs. You'll have a direct point of contact and constant communication throughout the development.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-brand">
+                    <div class="logo">
+                        <span class="logo-text">cod<span class="logo-infinity">∞</span>do</span>
+                    </div>
+                </div>
+                <div class="footer-contact">
+                    <a href="https://wa.me/5511999999999?text=Olá%20Codnodo!" 
+                       class="footer-whatsapp"
+                       target="_blank"
+                       rel="noopener noreferrer"
+                       data-whatsapp-pt="https://wa.me/5511999999999?text=Olá%20Codnodo!"
+                       data-whatsapp-en="https://wa.me/5511999999999?text=Hello%20Codnodo!">
+                        <span data-lang="pt">Fale conosco</span>
+                        <span data-lang="en" class="hidden">Contact us</span>
+                    </a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
+
